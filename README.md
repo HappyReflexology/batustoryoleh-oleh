@@ -2,6 +2,6 @@
 
 Landing page resmi Batu Story, 100 m dari Alun-Alun Kota Batu.
 
-Website: https://happyreflexology.github.io/batustoryoleh-oleh/
+Website: https://batustoryoleholeh.github.io/
 
 Order & reservasi via WhatsApp: 0857-5872-8198
